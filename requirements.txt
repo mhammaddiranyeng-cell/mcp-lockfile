@@ -1,0 +1,4 @@
+# mcplock itself needs only the standard library.
+# These are for the tests; `mcp` is the official SDK, used to check interoperability.
+pytest>=8.0
+mcp>=1.10,<2

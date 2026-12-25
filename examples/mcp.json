@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": ["examples/weather_server.py"]
+    }
+  }
+}
